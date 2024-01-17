@@ -1,1 +1,1 @@
-Welcome to the TEJ-Ribt wiki!
+Welcome to the TEJ-Robt wiki!

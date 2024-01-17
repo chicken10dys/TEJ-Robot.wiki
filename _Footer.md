@@ -7,3 +7,7 @@ Below you will find some key pages for learning about this robot and tips for wo
 
 ## Documentation Of This Robot
 * ### [Pin Layout](https://github.com/chicken10dys/TEJ-Robot/wiki/Pin-Layout)
+
+## Useful External Resources
+* ### [VEX EDR Pins](https://content.vexrobotics.com/docs/276-2194-Rev1-PINOUT.PDF)
+* ### [Programing a Relay](https://www.youtube.com/watch?v=FWvEEtrTGRQ)

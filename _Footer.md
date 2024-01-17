@@ -1,7 +1,5 @@
 # Introduction
-<p>
-This is the code repository for a robot made to compete in the _****Skills Ontario Competition 2023****_
-</p>
+This is the code repository for a robot made to compete in the _****Skills Ontario Competition 2023****_.
 
 ## Tips For Making Your Own VEX Robot For This Competition
 

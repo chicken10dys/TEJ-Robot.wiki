@@ -1,5 +1,6 @@
 # Introduction
 This is the code repository for a robot made to compete in the _****Skills Ontario Competition 2023****_.
+Below you will find some key pages for learning about this robot and tips for working with the VEX EDR.
 
 ## Tips For Making Your Own VEX Robot For This Competition
 * ### [Pairing The Controllers](https://github.com/chicken10dys/TEJ-Robot/wiki/Pairing-the-controllers)

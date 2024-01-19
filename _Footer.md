@@ -11,3 +11,4 @@ Below you will find some key pages for learning about this robot and tips for wo
 ## Useful External Resources
 * ### [VEX EDR Pins](https://content.vexrobotics.com/docs/276-2194-Rev1-PINOUT.PDF)
 * ### [Programing a Relay](https://www.youtube.com/watch?v=FWvEEtrTGRQ)
+* ### [Movement](https://xiaoxiae.github.io/Robotics-Simplified-Website/drivetrain-control/arcade-drive/)
